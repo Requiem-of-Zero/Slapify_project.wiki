@@ -25,8 +25,8 @@
 | `song_name`   | string    | not null, unique      |
 | `artist_name` | string    | not null, unique      |
 | `duration`    | string    | not null              |
-
-
+* ``
+* index on 
 ## `Playlists`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
