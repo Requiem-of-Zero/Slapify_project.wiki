@@ -44,7 +44,7 @@
 
 ## `Artists`
 
-| Colum name  | Data Type | Detail            |
+| Column name  | Data Type | Detail            |
 |-------------|-----------|-------------------|
 | `id`        | integer   | not null, indexed |
 | `name`      | string    | not null, unique  |
