@@ -20,8 +20,7 @@
 |---------------|-----------|-----------------------|
 | `id`          | integer   | primary key, not null |
 | `album_id`    | integer   | not null, indexed     |
-| `playlist_id` | integer   | not null, indexed     |
-| `like_id`     | integer   | not null, indexed     |
+| `playlist_id` | integer   | indexed               |
 | `song_name`   | string    | not null, unique      |
 | `artist_name` | string    | not null, unique      |
 | `duration`    | string    | not null              |
@@ -43,12 +42,11 @@
 | `id`        | integer   | primary key, not null |
 | `album_name`| string    | not null              |
 | `artist_id` | integer   | not null, indexed     |
-| `song_id`   | integer   | not null, indexed     |
 |`artist_name`| string    | not null              |
 | `year`      | integer   | not null              |
 
-*index on artist_id, unique: true
-*index on song_id, unique: true
+* index on artist_id, unique: true
+* index on song_id, unique: true
 ## `Artists`
 
 | Column name  | Data Type | Detail            |
