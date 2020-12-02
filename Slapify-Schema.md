@@ -1,6 +1,6 @@
-## `Users`
+## `users`
 
-| Column Name       | Data Type | Details                   |
+| column Name       | data Type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | primary key, not null     |
 | `email`           | string    | not null, indexed, unique |
@@ -14,9 +14,9 @@
 * index on session_token, unique: true
 * index on email, unique: true
 
-## `Song`
+## `song`
 
-| Column Name   | Data Type | Details               |
+| column Name   | data Type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | primary key, not null |
 | `album_id`    | integer   | not null, indexed     |
@@ -28,16 +28,16 @@
 * index on song_name, unique: true
 * index on playlist_id, unique: true
 
-## `Playlists`
-| Column Name | Data Type | Details               |
+## `playlists`
+| column Name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `title`     | string    | not null, unique      |
 | `user_id`   | integer   | not null, indexed     |
 
 
-## `Albums`
-| Column Name | Data Type | Details               |
+## `albums`
+| column Name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `album_name`| string    | not null              |
@@ -49,15 +49,15 @@
 * index on song_id, unique: true
 ## `Artists`
 
-| Column name  | Data Type | Detail            |
+| column name | data type | detail            |
 |-------------|-----------|-------------------|
 | `id`        | integer   | not null, indexed |
 | `name`      | string    | not null, unique  |
 | `artist_id` | integer   | not null          |
 
-## `Likes`
+## `likes`
 
-| Column name 	| Data Type 	| Detail            	|
+| column name 	| data type 	| detail            	|
 |-------------	|-----------	|-------------------	|
 | `id`        	| integer   	| not null, indexed 	|
 | `like_id`   	| integer   	| not null, indexed 	|
