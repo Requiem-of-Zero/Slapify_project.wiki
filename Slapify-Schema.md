@@ -27,7 +27,7 @@
 | `duration`    | string    | not null              |
 
 * index on song_name unique: true
-* index on 
+* index on playlist_id, unique
 ## `Playlists`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
