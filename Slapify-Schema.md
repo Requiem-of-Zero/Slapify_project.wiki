@@ -44,8 +44,8 @@
 | `album_name`| string    | not null              |
 | `artist_id` | integer   | not null, indexed     |
 | `song_id`   | integer   | not null, indexed     |
-| `about`     | string    | not null              |
-|             |           |                       |
+|`artist_name`| string    | not null              |
+| `year`      | integer   | not null              |
 
 *index on artist_id, unique: true
 *index on song_id, unique: true
