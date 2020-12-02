@@ -35,7 +35,6 @@
 | `id`        | integer   | primary key, not null |
 | `user_id`   | integer   | not null, indexed     |
 
-*index on user_id
 
 ## `Albums`
 | Column Name | Data Type | Details               |
@@ -55,8 +54,6 @@
 | `id`        | integer   | not null, indexed |
 | `name`      | string    | not null, unique  |
 | `artist_id` | integer   | not null          |
-
-* index on artist_id, unique: true
 
 ## `Likes`
 
