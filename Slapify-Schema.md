@@ -26,13 +26,16 @@
 | `artist_name` | string    | not null, unique      |
 | `duration`    | string    | not null              |
 
-* index on song_name unique: true
+* index on song_name unique
 * index on playlist_id, unique
+
 ## `Playlists`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `user_id`   | integer   | not null, indexed     |
+
+*index on user_id,
 
 ## `Albums`
 | Column Name | Data Type | Details               |
