@@ -26,6 +26,7 @@
 | `artist_name` | string    | not null, unique      |
 | `duration`    | string    | not null              |
 
+
 ## `Playlists`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -43,6 +44,15 @@
 
 ## `Artists`
 
-
+| Colum name  | Data Type | Detail            |
+|-------------|-----------|-------------------|
+| `id`        | integer   | not null, indexed |
+| `name`      | string    | not null, unique  |
+| `artist_id` | integer   | not null          |
 
 ## `Likes`
+
+| Column name 	| Data Type 	| Detail            	|
+|-------------	|-----------	|-------------------	|
+| `id`        	| integer   	| not null, indexed 	|
+| `like_id`   	| integer   	| not null, indexed 	|
