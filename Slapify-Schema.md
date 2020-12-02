@@ -33,6 +33,7 @@
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
+| `title`     | string    | not null, unique      |
 | `user_id`   | integer   | not null, indexed     |
 
 
@@ -40,6 +41,7 @@
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
+| `album_name`| string    | not null              |
 | `artist_id` | integer   | not null, indexed     |
 | `song_id`   | integer   | not null, indexed     |
 | `about`     | string    | not null              |
