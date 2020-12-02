@@ -1,3 +1,4 @@
+``` js
 entities: {
   users: {
     1: {
@@ -41,3 +42,4 @@ entities: {
     }
   }
 }
+```
