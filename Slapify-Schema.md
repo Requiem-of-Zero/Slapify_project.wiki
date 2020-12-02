@@ -26,8 +26,8 @@
 | `artist_name` | string    | not null, unique      |
 | `duration`    | string    | not null              |
 
-* index on song_name unique
-* index on playlist_id, unique
+* index on song_name, unique: true
+* index on playlist_id, unique: true
 
 ## `Playlists`
 | Column Name | Data Type | Details               |
@@ -35,7 +35,7 @@
 | `id`        | integer   | primary key, not null |
 | `user_id`   | integer   | not null, indexed     |
 
-*index on user_id,
+*index on user_id
 
 ## `Albums`
 | Column Name | Data Type | Details               |
@@ -46,6 +46,8 @@
 | `about`     | string    | not null              |
 |             |           |                       |
 
+*index on artist_id, unique: true
+*index on song_id, unique: true
 ## `Artists`
 
 | Column name  | Data Type | Detail            |
@@ -53,6 +55,8 @@
 | `id`        | integer   | not null, indexed |
 | `name`      | string    | not null, unique  |
 | `artist_id` | integer   | not null          |
+
+* index on artist_id, unique: true
 
 ## `Likes`
 
