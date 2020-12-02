@@ -1,0 +1,48 @@
+## `Users`
+
+| Column Name       | Data Type | Details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | primary key, not null     |
+| `email`           | string    | not null, indexed, unique |
+| `username`        | string    | not null, unique          |
+| `session_token`   | string    | not null, unique, indexed |
+| `password_digest` | string    | not null                  |
+| `created_at`      | timestamp | not null                  |
+| `updated_at`      | timestamp | not null                  |
+
+* index on username, unique: true
+* index on session_token, unique: true
+* index on email, unique: true
+
+## `Song`
+
+| Column Name   | Data Type | Details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | primary key, not null |
+| `album_id`    | integer   | not null, indexed     |
+| `playlist_id` | integer   | not null, indexed     |
+| `like_id`     | integer   | not null, indexed     |
+| `song_name`   | string    | not null, unique      |
+| `artist_name` | string    | not null, unique      |
+| `duration`    | string    | not null              |
+
+## `Playlists`
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | primary key, not null |
+| `user_id`   | integer   | not null, indexed     |
+
+## `Albums`
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | primary key, not null |
+| `artist_id` | integer   | not null, indexed     |
+| `song_id`   | integer   | not null, indexed     |
+| `about`     | string    | not null              |
+|             |           |                       |
+
+## `Artists`
+
+
+
+## `Likes`
