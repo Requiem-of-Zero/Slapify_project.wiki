@@ -61,12 +61,12 @@
       1: {
         id: 1,
         title: "Slaps",
-        userId: [1]
+        userId: 1
       },
       2: {
         id: 2,
         title: "Hero's friend's playlist",
-        userId: [1,2]
+        userId: 2
       }
     },
     errors: {
