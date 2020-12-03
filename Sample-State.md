@@ -73,6 +73,10 @@
       login: ["Invalid credentials"],
       playlistForm: ["Title cannot be blank"]
     },
+    ui: {
+      playing: true/false,
+      modal: true/false
+    },
     session: { currentUserId: 1 }
   }
 }
