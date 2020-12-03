@@ -62,7 +62,6 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `name`      | string    | not null, unique      |
-| `artist_id` | integer   | not null, indexed     |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 
@@ -73,7 +72,7 @@
 | column name 	| data type 	| detail            	|
 |-------------	|-----------	|-------------------	|
 | `id`        	| integer   	| primary key, not null	|
-| `like_id`   	| integer   	| not null, indexed 	|
+| `liker_id`   	| integer   	| not null, indexed 	|
 | `created_at`  | datetime      | not null              |
 | `updated_at`  | datetime      | not null              |
 
