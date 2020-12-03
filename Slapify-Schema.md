@@ -7,8 +7,8 @@
 | `username`        | string    | not null, unique          |
 | `session_token`   | string    | not null, unique, indexed |
 | `password_digest` | string    | not null                  |
-| `created_at`      | timestamp | not null                  |
-| `updated_at`      | timestamp | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 * index on username, unique: true
 * index on session_token, unique: true
@@ -24,6 +24,8 @@
 | `song_name`   | string    | not null, unique      |
 | `artist_name` | string    | not null, unique      |
 | `duration`    | string    | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 * index on song_name, unique: true
 * index on playlist_id, unique: true
@@ -34,6 +36,8 @@
 | `id`        | integer   | primary key, not null |
 | `title`     | string    | not null, unique      |
 | `user_id`   | integer   | not null, indexed     |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 
 
 ## `albums`
@@ -44,9 +48,12 @@
 | `artist_id` | integer   | not null, indexed     |
 |`artist_name`| string    | not null              |
 | `year`      | integer   | not null              |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 
 * index on artist_id, unique: true
 * index on song_id, unique: true
+
 ## `Artists`
 
 | column name | data type | detail            |
@@ -54,6 +61,10 @@
 | `id`        | integer   | not null, indexed |
 | `name`      | string    | not null, unique  |
 | `artist_id` | integer   | not null          |
+| `created_at`| datetime  | not null          |
+| `updated_at`| datetime  | not null          |
+
+* index on artist_id
 
 ## `likes`
 
@@ -61,3 +72,7 @@
 |-------------	|-----------	|-------------------	|
 | `id`        	| integer   	| not null, indexed 	|
 | `like_id`   	| integer   	| not null, indexed 	|
+| `created_at`  | datetime      | not null              |
+| `updated_at`  | datetime      | not null              |
+
+* index on like_id, unique: true
