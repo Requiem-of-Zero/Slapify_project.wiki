@@ -7,6 +7,9 @@
   * `SessionForm`
 * `/users/:userId`
   * `ProfileComponent`
+* `/albums`
+  * `AlbumIndex`
+    * `AlbumIndexItem`
 * `/albums/:albumId`
   * `AlbumComponent`
   * `SongIndex`
