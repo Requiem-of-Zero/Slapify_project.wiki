@@ -5,6 +5,8 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
+* `/users/:userId`
+  * `ProfileComponent`
 * `/albums/:albumId`
   * `AlbumComponent`
   * `SongIndex`
