@@ -1,11 +1,11 @@
 ## `users`
 
-| column Name       | data Type | details                   |
+| column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | primary key, not null     |
 | `email`           | string    | not null, indexed, unique |
 | `username`        | string    | not null, unique          |
-| `session_token`   | string    | not null, unique, indexed |
+| `session_token`   | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -14,9 +14,9 @@
 * index on session_token, unique: true
 * index on email, unique: true
 
-## `song`
+## `songs`
 
-| column Name   | data Type | details               |
+| column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | primary key, not null |
 | `album_id`    | integer   | not null, indexed     |
@@ -31,7 +31,8 @@
 * index on playlist_id, unique: true
 
 ## `playlists`
-| column Name | data type | details               |
+
+| column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `title`     | string    | not null, unique      |
@@ -41,7 +42,8 @@
 
 
 ## `albums`
-| column Name | data type | details               |
+
+| column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `album_name`| string    | not null              |
@@ -54,15 +56,15 @@
 * index on artist_id, unique: true
 * index on song_id, unique: true
 
-## `Artists`
+## `artists`
 
-| column name | data type | detail            |
-|-------------|-----------|-------------------|
-| `id`        | integer   | not null, indexed |
-| `name`      | string    | not null, unique  |
-| `artist_id` | integer   | not null          |
-| `created_at`| datetime  | not null          |
-| `updated_at`| datetime  | not null          |
+| column name | data type | detail                |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | primary key, not null |
+| `name`      | string    | not null, unique      |
+| `artist_id` | integer   | not null, indexed     |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 
 * index on artist_id
 
@@ -70,7 +72,7 @@
 
 | column name 	| data type 	| detail            	|
 |-------------	|-----------	|-------------------	|
-| `id`        	| integer   	| not null, indexed 	|
+| `id`        	| integer   	| primary key, not null	|
 | `like_id`   	| integer   	| not null, indexed 	|
 | `created_at`  | datetime      | not null              |
 | `updated_at`  | datetime      | not null              |
