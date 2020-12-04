@@ -10,9 +10,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* index on username, unique: true
-* index on session_token, unique: true
-* index on email, unique: true
+* index on `username`, unique: true
+* index on `session_token`, unique: true
+* index on `email`, unique: true
 
 ## `songs`
 
@@ -22,12 +22,11 @@
 | `album_id`    | integer   | not null, indexed     |
 | `playlist_id` | integer   | indexed               |
 | `song_name`   | string    | not null, unique      |
-| `artist_name` | string    | not null, unique      |
 | `duration`    | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-* index on song_name, unique: true
+* index on `song_name`, unique: true
 * index on playlist_id, unique: true
 
 ## `playlists`
@@ -39,7 +38,6 @@
 | `user_id`   | integer   | not null, indexed     |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
-
 
 ## `albums`
 
@@ -53,8 +51,8 @@
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 
-* index on artist_id, unique: true
-* index on song_id, unique: true
+* index on `artist_id`, unique: true
+* index on `song_id`, unique: true
 
 ## `artists`
 
@@ -75,4 +73,4 @@
 | `created_at`  | datetime      | not null              |
 | `updated_at`  | datetime      | not null              |
 
-* index on like_id, unique: true
+* index on `liker_id`, unique: true
