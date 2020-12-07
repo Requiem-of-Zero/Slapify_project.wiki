@@ -87,3 +87,4 @@
 | `updated_at`  | datetime      | not null              |
 
 * index on [`likable_id`, `likable_type`], unique: true
+* index on `user_id`, unique: true
