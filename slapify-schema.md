@@ -62,14 +62,29 @@
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 
+## `likeable_joins`
+
+| column name | data type | detail                |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | primary key, not null |
+| `playlist_id`| string   | not null              |
+| `song_id`   | string    | not null              |
+| `album_id`  | string    | not null              |     
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
+
+* index on `playlist_id`, unique: true
+* index on `song_id`, unique: true
+* index on `album_id`, unique: true
 
 ## `likes`
 
 | column name 	| data type 	| detail            	|
 |-------------	|-----------	|-------------------	|
 | `id`        	| integer   	| primary key, not null	|
-| `liker_id`   	| integer   	| not null, indexed 	|
+| `likable_id`  | integer   	| not null, indexed 	|
+| `likable_type`| string   	| not null, indexed 	|
 | `created_at`  | datetime      | not null              |
 | `updated_at`  | datetime      | not null              |
 
-* index on `liker_id`, unique: true
+* index on [`likable_id`, `likable_type`]
