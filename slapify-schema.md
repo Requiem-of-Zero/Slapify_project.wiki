@@ -27,7 +27,20 @@
 | `updated_at`  | datetime  | not null              |
 
 * index on `song_name`, unique: true
-* index on playlist_id, unique: true
+* index on `playlist_id`, unique: true
+
+## `playlist_songs`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | primary key, not null |
+| `playlist_id`|integer  | not null, indexed     |
+| `song_id`   | integer   | not null, indexed     |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
+
+* index on [`playlist_id`, `song_id`], unique: true
+* index on `song_id`, unique: true
 
 ## `playlists`
 
@@ -62,29 +75,15 @@
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 
-## `likeable_joins`
-
-| column name | data type | detail                |
-|-------------|-----------|-----------------------|
-| `id`        | integer   | primary key, not null |
-| `playlist_id`| string   | not null              |
-| `song_id`   | string    | not null              |
-| `album_id`  | string    | not null              |     
-| `created_at`| datetime  | not null              |
-| `updated_at`| datetime  | not null              |
-
-* index on `playlist_id`, unique: true
-* index on `song_id`, unique: true
-* index on `album_id`, unique: true
-
 ## `likes`
 
 | column name 	| data type 	| detail            	|
 |-------------	|-----------	|-------------------	|
 | `id`        	| integer   	| primary key, not null	|
-| `likable_id`  | integer   	| not null, indexed 	|
-| `likable_type`| string   	| not null, indexed 	|
+| `likeable_id` | integer   	| not null, indexed 	|
+| `likeable_type`| string   	| not null, indexed 	|
+| `user_id`     | integer   	| not null, indexed 	|
 | `created_at`  | datetime      | not null              |
 | `updated_at`  | datetime      | not null              |
 
-* index on [`likable_id`, `likable_type`]
+* index on [`likable_id`, `likable_type`], unique: true
