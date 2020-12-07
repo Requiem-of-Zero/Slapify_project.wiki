@@ -20,14 +20,12 @@
 |---------------|-----------|-----------------------|
 | `id`          | integer   | primary key, not null |
 | `album_id`    | integer   | not null, indexed     |
-| `playlist_id` | integer   | indexed               |
 | `song_name`   | string    | not null, unique      |
 | `duration`    | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
 * index on `song_name`, unique: true
-* index on `playlist_id`, unique: true
 
 ## `playlist_songs`
 
