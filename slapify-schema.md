@@ -56,7 +56,6 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `album_name`| string    | not null              |
-| `artist_id` | integer   | not null, indexed     |
 | `year`      | integer   | not null              |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
@@ -70,11 +69,23 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | primary key, not null |
 | `name`      | string    | not null, unique      |
-| `album_id`  | integer   | not null, indexed     |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 
 * index on `album_id`, unique: true
+
+## `artist_music`
+
+| column name 	| data type 	| detail            	|
+|-------------	|-----------	|-------------------	|
+| `id`        	| integer   	| primary key, not null	|
+| `music_id`    | integer   	| not null, indexed 	|
+| `music_type`  | string   	| not null, indexed 	|
+| `artist_id`   | integer   	| not null, indexed 	|
+| `created_at`  | datetime      | not null              |
+| `updated_at`  | datetime      | not null              |
+
+* index on `user_id`, unique: true
 
 ## `likes`
 
