@@ -102,7 +102,7 @@
         musicType: 'albums',
         artistId: 2
       }
-    }
+    },
   },
     errors: {
       login: ["Invalid credentials"],
