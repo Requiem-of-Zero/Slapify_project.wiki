@@ -16,29 +16,41 @@
     likes: {
       1: {
         id: 1,
-        like_id: 1
+        likeableId: 1,
+        likeableType: 'song',
+        userId: 1
       }
       2: {
         id: 2,
-        like_id: 2
+        likeableId: 2,
+        likeableType: 'song',
+        userId: 2
       }
-    }
+    },
     songs: {
       1: {
         id: 1,
         albumId: 1,
-        playlistId: 2,
         songName: "The Victim",
-        artistName: "Red",
-        duration: document.getElementById("theVictim").duration//?
+        duration: '3:00'//?
       },
       2: {
         id: 2,
         albumId: 2,
-        playlistId: 1,
         songName: "Pain",
-        artistName: "Three Days Grace",
-        duration: document.getElementById("pain").duration //?
+        duration: '3:00' //?
+      }
+    },
+    playlistSongs: {
+      1: {
+        id: 1,
+        playlistId: 1,
+        songId: 2
+      },
+      2: {
+        id: 2,
+        playlistId: 2,
+        songId: 1
       }
     },
     albums: {
@@ -46,14 +58,12 @@
         id: 1,
         albumName: "Declaration",
         year: 2020,
-        artistName: "Red",
         artistId: 1
       },
       2: {
         id: 2,
         albumName: "One-X",
         year: 2006,
-        artistName: "Three Days Grace",
         artistId: 2
       }
     },
@@ -69,6 +79,31 @@
         userId: 2
       }
     },
+    artists: {
+      1: {
+        id: 1,
+        name: 'Red'
+      },
+      2: {
+        id: 2,
+        name: 'Three Days Grace'
+      }
+    },
+    artistMusic: {
+      1: {
+        id: 1,
+        musicId: 1,
+        musicType: 'albums',
+        artistId: 1
+      },
+      2: {
+        id: 2,
+        musicId: 2,
+        musicType: 'albums',
+        artistId: 2
+      }
+    }
+  },
     errors: {
       login: ["Invalid credentials"],
       playlistForm: ["Title cannot be blank"]
@@ -78,6 +113,5 @@
       modal: true/false
     },
     session: { currentUserId: 1 }
-  }
 }
 ```
