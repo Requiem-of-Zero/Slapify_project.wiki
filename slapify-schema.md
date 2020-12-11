@@ -21,7 +21,6 @@
 | `id`          | integer   | primary key, not null |
 | `album_id`    | integer   | not null, indexed     |
 | `song_name`   | string    | not null, unique      |
-| `duration`    | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
