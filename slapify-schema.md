@@ -59,9 +59,6 @@
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 
-* index on `artist_id`, unique: true
-* index on `song_id`, unique: true
-
 ## `artists`
 
 | column name | data type | detail                |
@@ -70,8 +67,6 @@
 | `name`      | string    | not null, unique      |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
-
-* index on `album_id`, unique: true
 
 ## `artist_music`
 
@@ -83,8 +78,6 @@
 | `artist_id`   | integer   	| not null, indexed 	|
 | `created_at`  | datetime      | not null              |
 | `updated_at`  | datetime      | not null              |
-
-* index on `user_id`, unique: true
 
 ## `likes`
 
