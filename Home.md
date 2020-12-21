@@ -1,4 +1,4 @@
-Welcome to the Slapify wiki!
+### Welcome to the Slapify wiki!
 A clone of Spotify, a music streaming and social media platform. Users are able to listen to select songs from select albums.
 
 # Slapify Design Documents
